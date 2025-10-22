@@ -95,14 +95,14 @@ python tests/test_installation.py
 
 ## Citation
 
-```bibtex
+<!-- ```bibtex
 @article{mediani2025xismooth,
   title={XI-Smooth: Parametric Smoothing of Probability Models},
   author={Mediani, Mohammed and others},
   journal={AI Open},
   year={2025}
 }
-```
+``` -->
 
 ## License
 
